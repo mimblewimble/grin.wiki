@@ -13,6 +13,6 @@ The comparison between Grin as an implementation and MimbleWimble as its core pr
 ### ZCash Wins
 
 - MimbleWimble does not support scripting. While some features that were introduced in Bitcoin through scripting can still exist in MimbleWimle (like multisig and time locks), the absence of generalized scripting is more limited. Note that at this time ZCash does not support generalized scripting either but there is no theoretical reason why it couldn't.
- - While Grin transaction outputs are fully obscured, it's still possible to trace which inputs links to which outputs at least until some age. But it's unclear at this point what information could be derived from this.
- - Implementation based on a fork of Bitcoin Core, which is a very mature (albeit hard to maintain) codebase.
- - ZCash is backed by a funded company.
+- While Grin transaction outputs are fully obscured, it's still possible to trace which inputs links to which outputs at least until some age. But it's unclear at this point what information could be derived from this.
+- Implementation based on a fork of Bitcoin Core, which is a very mature (albeit hard to maintain) codebase.
+- ZCash is backed by a funded company.
