@@ -16,3 +16,7 @@ The comparison between Grin as an implementation and MimbleWimble as its core pr
 - While Grin transaction outputs are fully obscured, it's still possible to trace which inputs links to which outputs at least until some age. But it's unclear at this point what information could be derived from this.
 - Implementation based on a fork of Bitcoin Core, which is a very mature (albeit hard to maintain) codebase.
 - ZCash is backed by a funded company.
+
+### Related Discussions
+
+https://www.reddit.com/r/Mimblewimble/comments/59qulw/mimblewimble_vs_zcash/
