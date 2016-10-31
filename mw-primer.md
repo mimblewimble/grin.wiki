@@ -4,6 +4,8 @@
 
 [2] Andrew Poelstra White Paper: https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf
 
+-----
+
     MIMBLEWIMBLE
     Tom Elvis Jedusor
     19 July, 2016
