@@ -1,3 +1,5 @@
+**_WORK IN PROGRESS_**
+
 # Economic Policy: Fees and Mining Reward
 
 ## Considerations
