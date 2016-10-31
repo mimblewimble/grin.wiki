@@ -3,6 +3,7 @@ Welcome to the grin wiki!
 # Getting Started
 
 [[Primer on MimbleWimble|mw-primer]]
+
 [[Grin/MimbleWimble vs ZCash|grin-vs-zcash]]
 
 # Specification
