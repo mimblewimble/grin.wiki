@@ -2,12 +2,12 @@ The comparison between Grin as an implementation and MimbleWimble as its core pr
 
 ### Grin Wins
 
- - No trusted setup required (or any kind of setup for that matter, other than choosing a genesis block).
- - Excellent asymptotic scaling and practical scaling. Grin scales with the UTXO set and each UTXO can be made tiny after some time (as the rangeproof can be eventually dropped).
- - Building transactions and verifying them in MimbleWimble is trivial computationally and can easily be done on smartphones or raspberry pies. On the other hand, at the time of this writing, building ZCash blinded transactions requires around 4GB of memory and about a minute of computation.
- - All transactions in MimbleWimble are obscured by default while ZCash transparent transactions seem to be the majority of transactions at this point.
- - Only relies on simple and very well vetted cryptographic constructs and assumptions.
- - Green field implementation that strives to be as clear and simple as possible, making it easier to audit and maintain in the future.
+- No trusted setup required (or any kind of setup for that matter, other than choosing a genesis block).
+- Excellent asymptotic scaling and practical scaling. Grin scales with the UTXO set and each UTXO can be made tiny after some time (as the rangeproof can be eventually dropped).
+- Building transactions and verifying them in MimbleWimble is trivial computationally and can easily be done on smartphones or raspberry pies. On the other hand, at the time of this writing, building ZCash blinded transactions requires around 4GB of memory and about a minute of computation.
+- All transactions in MimbleWimble are obscured by default while ZCash transparent transactions seem to be the majority of transactions at this point.
+- Only relies on simple and very well vetted cryptographic constructs and assumptions.
+- Green field implementation that strives to be as clear and simple as possible, making it easier to audit and maintain in the future.
  - Grin is a community driven implementation with no "Founders Reward".
 
 ### ZCash Wins
